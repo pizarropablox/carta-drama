@@ -139,9 +139,10 @@ nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:
 </style>
 <section id="corregir" class="red">
   <h2>¿Anular o devolver?</h2>
+  <p>Si la persona no pagó, anula. Si ya pagó y hay que devolverle su plata, haz una devolución.</p>
   <div class="two">
-    <div><h3>Anular</h3><p>La venta no corrió: tarjeta rechazada o marcaste mal. <b>No sale plata de la caja.</b></p><p><span class="b">Ventas</span> → <span class="b">Anular</span> → escribe el motivo → <span class="b">Anular venta</span></p></div>
-    <div><h3>Devolución</h3><p>La venta sí se pagó y hay que devolver, por ejemplo porque se acabó el trago. <b>Sale efectivo de la caja.</b></p><p><span class="b">Ventas</span> → <span class="b">Devolución</span> → monto y motivo</p></div>
+    <div><h3>Anular</h3><p>La venta no corrió: la tarjeta salió rechazada, la persona se arrepintió antes de pagar o marcaste mal. <b>No le devuelves plata a la persona.</b></p><p><span class="b">Ventas</span> → <span class="b">Anular</span> → escribe el motivo → <span class="b">Anular venta</span></p></div>
+    <div><h3>Devolución</h3><p>La persona ya pagó y hay que devolverle, por ejemplo porque se acabó su trago. <b>Le devuelves el monto en efectivo a la persona, aunque haya pagado con tarjeta.</b></p><p><span class="b">Ventas</span> → <span class="b">Devolución</span> → monto y motivo</p></div>
   </div>
 </section>
 
@@ -193,7 +194,7 @@ const T=[
 ['v4','2 Tropical Gin con tarjeta y $2.000 de propina','','Total: $16.000'],
 ['c1','La tarjeta salió rechazada','Vende 1 Agua con tarjeta y toca «Siguiente venta». Después entra a Ventas y anúlala.','Queda tachada en la lista'],
 ['c2','Marcaste mal','Vende 2 Cervezas con tarjeta. El cliente quería 2 Aguas y ya pagó: anula las cervezas y registra las aguas, sin volver a cobrar.','Quedan solo las 2 Aguas, por $5.000'],
-['c3','Hay que devolver plata','Ventas → Devolución → $3.000 → motivo «se acabó el trago».','Te dice cuánto entregar de la caja'],
+['c3','Hay que devolver plata','Ventas → Devolución → $3.000 → motivo «se acabó el trago».','La app te dice cuánto efectivo entregarle a la persona'],
 ['c4','Vaciaste el pedido sin querer','Arma un pedido, toca «Vaciar» y al tiro «Deshacer». Dura unos 5 segundos.','El pedido vuelve'],
 ['n1','Se acabó el Tropical Gin','Márcalo en «Agotados», al final de los productos, e intenta venderlo. Después tócalo y elige «Sí, llegó más».','No te deja venderlo hasta que llega más'],
 ['n2','Se cerró la app','Arma un pedido de 3 cosas, cierra la app del todo y ábrela de nuevo.','El pedido sigue ahí. Vuelve a elegir el medio de pago'],
